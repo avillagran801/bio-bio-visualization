@@ -25,6 +25,7 @@ CRIME_COLS = ["Robos", "Homicidios", "Violaciones", "Lesiones", "Hurtos"]
 
 COLUMN_RENAME_MAP = {
     "ID_UV": "ID UNIDAD VECINAL",
+    "NOMBRE_UV": "NOMBRE UNIDAD VECINAL",
     "n_per": "N° PERSONAS",
     "n_hog": "N° HOGARES",
     "n_estab_educ": "N° ESTABLECIMIENTOS EDUCACIONALES",

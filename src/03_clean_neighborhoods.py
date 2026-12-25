@@ -14,6 +14,7 @@ REGION_CODE = 8            # Biobío
 EQUIPMENT_COLS = [
     "COMUNA",
     "ID_UV",
+    "NOMBRE_UV",
     "n_estab_educ",
     "n_estab_salud",
     "n_parques_plazas",
