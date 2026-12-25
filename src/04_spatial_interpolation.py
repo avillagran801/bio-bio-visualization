@@ -39,6 +39,7 @@ COLUMN_RENAME_MAP = {
     "n_ferias_libres": "N° FERIAS LIBRES",
     "n_cuart_carabineros": "N° CUARTELES DE CARABINEROS",
     "n_cuart_bomberos": "N° CUARTELES DE BOMBEROS",
+    "n_unid_PDI": "N° UNIDADES PDI",
     "Robos": "N° ROBOS",
     "Homicidios": "N° HOMICIDIOS",
     "Violaciones": "N° VIOLACIONES",

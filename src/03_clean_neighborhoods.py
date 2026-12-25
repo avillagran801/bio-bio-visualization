@@ -26,6 +26,7 @@ EQUIPMENT_COLS = [
     "n_ferias_libres",
     "n_cuart_carabineros",
     "n_cuart_bomberos",
+    "n_unid_PDI",
     "geometry",
 ]
 
