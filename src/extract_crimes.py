@@ -7,8 +7,8 @@ BIOBIO_START_PAGE = 94   # 1-indexed (3.10. REGIÓN DEL BIOBÍO)
 BIOBIO_END_PAGE = 118    # 1-indexed (last page before La Araucanía on p. 119)
 
 MAIN_CRIME_COLS = [
-    "City",
-    "Area",
+    "Ciudad",
+    "Cuadrante",
     "Robos",
     "Homicidios",
     "Violaciones",
@@ -106,13 +106,13 @@ def extract_biobio_crimes(
                     # 'Hurtos' is the last crime row for every area
                     # It marks the start of another dictionary
                     if row_title == "Hurtos":
-                        aux_area_data["City"] = city
-                        aux_area_data["Area"] = area
+                        aux_area_data["Ciudad"] = city
+                        aux_area_data["Cuadrante"] = area
                         ordered_data.append(aux_area_data)
                         aux_area_data = {}
 
     df = pd.DataFrame(ordered_data)
-    cols = ["City", "Area"] + [c for c in df.columns if c not in ("City", "Area")]
+    cols = ["Ciudad", "Cuadrante"] + [c for c in df.columns if c not in ("Ciudad", "Cuadrante")]
     return df[cols]
 
 
@@ -136,4 +136,4 @@ def run(
 if __name__ == "__main__":
     full_df, main_df = run()
     print(f"Biobío full: {full_df.shape} | Main categories: {main_df.shape}")
-    print(f"Comunas ({full_df['City'].nunique()}): {sorted(full_df['City'].unique())}")
+    print(f"Comunas ({full_df['Ciudad'].nunique()}): {sorted(full_df['Ciudad'].unique())}")
