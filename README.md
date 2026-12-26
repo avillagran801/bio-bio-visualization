@@ -4,7 +4,7 @@ An end-to-end geospatial data engineering and visualization pipeline that maps o
 
 > **Project Background:** This repository is a refactoring project based on an earlier Data Analysis project originally developed for a university course in 2025. It restructures the original analysis into a modular, reproducible Python geospatial pipeline with an interactive web dashboard.
 
-🔗 **Live Interactive Dashboard:** `https://avillagran801.github.io/bio-bio-visualization/`
+🔗 **Live Interactive Dashboard:** [https://avillagran801.github.io/bio-bio-visualization/](https://avillagran801.github.io/bio-bio-visualization/)
 
 ---
 
